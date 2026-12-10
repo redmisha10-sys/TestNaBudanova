@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тест на Буданова</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="app">
+
+  <section id="screen-start" class="screen active">
+    <span class="kicker">Certified Nonsense</span>
+    <h1 id="test-title"></h1>
+    <p id="test-subtitle"></p>
+    <button class="btn btn-primary" id="start-btn">Почати тест</button>
+    <p class="disclaimer" id="test-disclaimer"></p>
+  </section>
+
+  <section id="screen-quiz" class="screen">
+    <div class="progress"><span id="progress-bar"></span></div>
+    <div class="counter" id="counter"></div>
+    <h2 id="question-text"></h2>
+    <div class="options" id="options"></div>
+  </section>
+
+  <section id="screen-result" class="screen">
+    <span class="kicker">Your official diagnosis</span>
+    <h2 class="result-title" id="result-title"></h2>
+    <p id="result-text"></p>
+    <div class="result-actions">
+      <button class="btn btn-primary" id="download-btn">Завантажити сертифікат 📜</button>
+      <button class="btn btn-primary" id="restart-btn">Пройти ще раз</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- Budanov flash overlay (hidden by default) -->
+<img id="budanov-flash" class="budanov-flash" src="budanov.png" alt="" aria-hidden="true">
+
+<audio id="bg-music" loop preload="none">
+  <source src="music.aac" type="audio/ogg">
+  <source src="music.aac" type="audio/mpeg">
+</audio>
+<button id="mute-btn" class="mute-btn" type="button" aria-label="Увімкнути/вимкнути музику">🔊</button>
+
+<script src="app.js" defer></script>
+</body>
+</html>
